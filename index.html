@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Darin Cell | Celulares, acessórios e conserto em Jerumenha</title>
 <meta name="description" content="Celulares novos e usados, capinhas, fones, cartão de memória e conserto de celular e computador em Jerumenha, Piauí. Chame no WhatsApp.">
 <meta name="robots" content="noindex">
@@ -12,13 +12,9 @@
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <style>
-:root{--azul:#1b6a90;--noite:#0f3f58;--verm:#d8322a;--placa:#f3f6f7;--parede:#25282c;--fio:#cfdae0;--txt:#1f2d36;--suave:#51656f;--m:max(clamp(1.25rem,4vw,3.5rem),env(safe-area-inset-left),env(safe-area-inset-right));--curva:cubic-bezier(.22,1,.36,1)}
+:root{--azul:#1b6a90;--noite:#0f3f58;--verm:#d8322a;--placa:#f3f6f7;--parede:#25282c;--fio:#cfdae0;--txt:#1f2d36;--suave:#51656f;--m:clamp(1.25rem,4vw,3.5rem);--curva:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;color-scheme:light;-webkit-tap-highlight-color:#1b6a9033}
-a,button,label,input,select{touch-action:manipulation}
-.pular{position:absolute;left:1rem;top:-6rem;z-index:9;background:#fff;color:var(--noite);padding:.8rem 1.2rem;border-radius:6px;font-weight:700}
-.pular:focus{top:1rem}
-body:has(dialog[open]){overflow:hidden}
+html{scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--txt);font:400 1.0625rem/1.55 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:hidden}
 h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
 img{display:block;width:100%;height:100%;object-fit:cover}
@@ -51,9 +47,6 @@ h2{font-stretch:125%;font-weight:900;letter-spacing:-.03em;line-height:1;font-si
 .palavra{font-size:16vw;white-space:nowrap;color:var(--azul);transition:opacity .3s,transform .6s var(--curva)}
 .palavra.fio{color:transparent;-webkit-text-stroke:2px #fff;z-index:2;pointer-events:none}
 .quadro{height:100%;aspect-ratio:4/5;border-radius:10px;overflow:hidden;z-index:1;background:#dbe5ea;transition:opacity .3s,transform .6s var(--curva)}
-.palco .pausa{place-self:end;z-index:3;width:48px;height:48px;display:grid;place-items:center;border:0;border-radius:6px;background:#fff;color:var(--noite);cursor:pointer;box-shadow:0 0 0 2px var(--fio)}
-.pausa:hover{color:var(--verm)}
-.pausa svg{width:20px}
 .saindo .palavra{opacity:0;transform:translateX(-5%)}
 .saindo .quadro{opacity:0;transform:translateY(24px) scale(.97)}
 .fala{display:flex;align-items:center;justify-content:space-between;gap:1.25rem 2rem;margin-top:1.75rem}
@@ -70,7 +63,7 @@ section{padding:clamp(3.5rem,9vw,7rem) var(--m)}
 /* celulares */
 .cels{display:grid;grid-template-columns:repeat(3,1fr);gap:2.25rem 1.5rem}
 .cel{display:flex;flex-direction:column}
-.cel .foto{aspect-ratio:1;border-radius:8px;overflow:hidden;background:#dbe5ea;position:relative}
+.cel .foto{aspect-ratio:1;border-radius:8px;overflow:hidden;background:var(--placa);position:relative}
 .cel .foto img{transition:transform .7s var(--curva)}
 .cel:hover .foto img{transform:scale(1.04)}
 .sem{display:grid;place-items:center;height:100%;color:var(--suave)}
@@ -84,11 +77,11 @@ section{padding:clamp(3.5rem,9vw,7rem) var(--m)}
 .aces{background:var(--placa)}
 .trio{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.25rem}
 .ac{background:#fff;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
-.ac .foto{background:#dbe5ea;height:clamp(190px,24vw,320px)}
-.ac>div:last-child{padding:1.4rem;display:flex;flex-direction:column;flex:1;gap:.5rem}
+.ac .foto{height:clamp(190px,24vw,320px)}
+.ac div:last-child{padding:1.4rem;display:flex;flex-direction:column;flex:1;gap:.5rem}
 .ac h3{font-size:1.4rem;line-height:1.15}
 .ac p{color:var(--suave)}
-.ac form,.ac .ir{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:auto;padding-top:.75rem}
+.ac form{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:auto;padding-top:.75rem}
 .ac input{flex:1 1 180px;min-width:0}
 .ac label{flex-basis:100%;font-weight:600;margin-bottom:-.4rem}
 input,select{width:100%;min-height:50px;border:2px solid var(--fio);border-radius:6px;background:#fff;padding:.5rem .9rem}
@@ -101,7 +94,7 @@ input,select{width:100%;min-height:50px;border:2px solid var(--fio);border-radiu
 .listas h3{font-size:1.1rem;margin-bottom:.4rem}
 .listas li{padding:.55rem 0;border-top:1px solid #ffffff2e;color:#d3dade}
 .fotos2{display:grid;grid-template-columns:1.35fr 1fr;gap:1rem;height:clamp(320px,44vw,600px)}
-.fotos2 img{background:#353a40;border-radius:8px;min-height:0}
+.fotos2 img{border-radius:8px;min-height:0}
 .fotos2 img+img{height:72%;align-self:end}
 
 .loja{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem clamp(2rem,6vw,6rem)}
@@ -112,7 +105,7 @@ footer{background:var(--parede);color:#c5cdd2;padding:1.75rem var(--m);display:f
 footer button{background:none;border:0;color:#fff;text-decoration:underline;text-underline-offset:.25em;min-height:44px;padding:0;cursor:pointer}
 
 /* painel */
-dialog{overscroll-behavior:contain;border:0;padding:0;width:min(560px,100%);height:100dvh;max-height:none;margin:0 0 0 auto;background:#fff;color:var(--txt)}
+dialog{border:0;padding:0;width:min(560px,100%);height:100dvh;max-height:none;margin:0 0 0 auto;background:#fff;color:var(--txt)}
 dialog::backdrop{background:#10181ca6}
 .p-topo{position:sticky;top:0;z-index:1;background:var(--azul);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:.75rem 1.25rem}
 .p-topo h2{color:#fff;font-size:1.35rem}
@@ -158,10 +151,9 @@ dialog::backdrop{background:#10181ca6}
 </style>
 </head>
 <body>
-<a class="pular" href="#celulares">Pular para os celulares</a>
 <div class="demo" id="demo">Modelo de demonstração. Celulares, preços, serviços e fotos são exemplos.</div>
 <header class="topo">
-  <a class="logo larga" translate="no" href="#inicio" aria-label="Darin Cell, início"><span aria-hidden="true">DAR<i>I<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M12 2v9M6 6a8.5 8.5 0 1 0 12 0"/></svg></i>N <b>CELL</b></span></a>
+  <a class="logo larga" href="#inicio" aria-label="Darin Cell, início"><span aria-hidden="true">DAR<i>I<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M12 2v9M6 6a8.5 8.5 0 1 0 12 0"/></svg></i>N <b>CELL</b></span></a>
   <nav aria-label="Seções"><a href="#celulares">Celulares</a><a href="#acessorios">Acessórios</a><a href="#conserto">Conserto</a><a href="#loja">A loja</a></nav>
 </header>
 
@@ -170,9 +162,8 @@ dialog::backdrop{background:#10181ca6}
   <h1 class="so-leitor">Darin Cell: celulares, acessórios e conserto em Jerumenha</h1>
   <div class="palco">
     <div class="palavra larga" id="pal1" aria-hidden="true">CELULAR</div>
-    <div class="quadro"><img id="hfoto" width="800" height="1000" alt="" fetchpriority="high"></div>
+    <div class="quadro"><img id="hfoto" alt="" fetchpriority="high"></div>
     <div class="palavra fio larga" id="pal2" aria-hidden="true">CELULAR</div>
-    <button class="pausa" id="pausa" type="button" aria-label="Pausar a troca de fotos" hidden><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path/></svg></button>
   </div>
   <div class="fala"><p id="htxt"></p><a class="bt" id="hbt"></a></div>
   <div class="abas" id="abas" role="group" aria-label="O que você procura?"></div>
@@ -187,13 +178,13 @@ dialog::backdrop{background:#10181ca6}
 <section class="aces" id="acessorios">
   <div class="cab"><h2>Capinha, fone e memória</h2></div>
   <div class="trio">
-    <article class="ac"><div class="foto"><img loading="lazy" data-u="1692780256774-198bc0a3bbf0" data-w="1000" width="1000" height="666" alt="Capinhas de várias cores lado a lado"></div>
+    <article class="ac"><div class="foto"><img loading="lazy" data-u="1692780256774-198bc0a3bbf0" data-w="1000" alt="Capinhas de várias cores lado a lado"></div>
       <div><h3>Capinhas</h3><p>Diga o modelo do seu celular e o Dario manda as cores que tem.</p>
-      <form id="fcap"><label for="modelo">Qual é o seu celular?</label><input id="modelo" name="modelo" placeholder="Ex.: Samsung A15…" maxlength="40" autocomplete="off"><button class="bt">Ver cores no zap</button></form></div></article>
-    <article class="ac"><div class="foto"><img loading="lazy" data-u="1590658268037-6bf12165a8df" data-w="700" width="700" height="466" alt="Fones sem fio preto e branco"></div>
-      <div><h3>Fones</h3><p>Com fio e Bluetooth.</p><div class="ir"><a class="bt" data-zap="Oi, Dario! Vim pelo site e quero um fone. Quais modelos e cores você tem?">Comprar</a></div></div></article>
-    <article class="ac"><div class="foto"><img loading="lazy" data-u="1632488507420-64f41ca8dd59" data-w="700" width="700" height="466" alt="Mão segurando um cartão de memória micro SD"></div>
-      <div><h3>Cartão de memória</h3><p>Mais espaço pra foto, vídeo e música.</p><div class="ir"><a class="bt" data-zap="Oi, Dario! Vim pelo site e quero um cartão de memória. Quais tamanhos você tem?">Comprar</a></div></div></article>
+      <form id="fcap"><label for="modelo">Qual é o seu celular?</label><input id="modelo" placeholder="Ex.: Samsung A15" maxlength="40" autocomplete="off"><button class="bt">Ver cores no zap</button></form></div></article>
+    <article class="ac"><div class="foto"><img loading="lazy" data-u="1590658268037-6bf12165a8df" data-w="700" alt="Fones sem fio preto e branco"></div>
+      <div><h3>Fones</h3><p>Com fio e Bluetooth.</p><form><a class="bt" data-zap="Oi, Dario! Vim pelo site e quero um fone. Quais modelos e cores você tem?">Comprar</a></form></div></article>
+    <article class="ac"><div class="foto"><img loading="lazy" data-u="1632488507420-64f41ca8dd59" data-w="700" alt="Mão segurando um cartão de memória micro SD"></div>
+      <div><h3>Cartão de memória</h3><p>Mais espaço pra foto, vídeo e música.</p><form><a class="bt" data-zap="Oi, Dario! Vim pelo site e quero um cartão de memória. Quais tamanhos você tem?">Comprar</a></form></div></article>
   </div>
 </section>
 
@@ -207,13 +198,13 @@ dialog::backdrop{background:#10181ca6}
     </div>
     <a class="bt" data-zap="Oi, Dario! Vim pelo site e preciso de um conserto. Vou te mandar um vídeo do problema.">Mandar vídeo no zap</a>
   </div>
-  <div class="fotos2"><img loading="lazy" data-u="1539331586018-346b53b2aaa4" data-w="900" width="900" height="600" alt="Celular aberto durante a troca de tela"><img loading="lazy" data-u="1721333089073-215a56fd710c" data-w="700" width="700" height="466" alt="Conserto de notebook com chave de fenda"></div>
+  <div class="fotos2"><img loading="lazy" data-u="1539331586018-346b53b2aaa4" data-w="900" alt="Celular aberto durante a troca de tela"><img loading="lazy" data-u="1721333089073-215a56fd710c" data-w="700" alt="Conserto de notebook com chave de fenda"></div>
 </section>
 
 <section class="loja" id="loja">
   <h2>Passa na loja, em Jerumenha</h2>
   <div>
-    <dl><dt>WhatsApp</dt><dd style="white-space:nowrap">(89) 99456-4422</dd><dt>Instagram</dt><dd>@darincell_jerumenha</dd><dt>Endereço</dt><dd>A confirmar com o Dario</dd><dt>Horário</dt><dd>A confirmar com o Dario</dd></dl>
+    <dl><dt>WhatsApp</dt><dd>(89) 99456-4422</dd><dt>Instagram</dt><dd>@darincell_jerumenha</dd><dt>Endereço</dt><dd>A confirmar com o Dario</dd><dt>Horário</dt><dd>A confirmar com o Dario</dd></dl>
     <div class="botoes"><a class="bt" data-zap="Oi, Dario! Vim pelo site. A loja está aberta agora?">Chamar no zap</a><a class="bt vaz" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Darin+Cell+Jerumenha+PI">Ver no mapa</a><a class="bt vaz" target="_blank" rel="noopener" href="https://www.instagram.com/darincell_jerumenha">Instagram</a></div>
   </div>
 </section>
@@ -226,11 +217,11 @@ dialog::backdrop{background:#10181ca6}
     <p class="p-aviso">Demonstração: o que você cadastrar aparece só neste aparelho. Na versão final, tem senha e aparece pra todo mundo.</p>
     <h3>Adicionar celular</h3>
     <form id="novo">
-      <label class="pega todo"><span id="pegatxt">Tirar ou escolher foto</span><img id="prev" alt="Foto escolhida" hidden><input type="file" id="arq" name="foto" accept="image/*" aria-label="Foto do celular"></label>
-      <label class="todo">Modelo<input name="nome" required maxlength="50" placeholder="Ex.: Moto G54…" autocomplete="off"></label>
-      <label class="todo">Memória e estado<input name="detalhe" maxlength="70" placeholder="Ex.: 128 GB, risquinho na tampa…" autocomplete="off"></label>
+      <label class="pega todo"><span id="pegatxt">Tirar ou escolher foto</span><img id="prev" alt="Foto escolhida" hidden><input type="file" id="arq" accept="image/*" aria-label="Foto do celular"></label>
+      <label class="todo">Modelo<input name="nome" required maxlength="50" placeholder="Ex.: Moto G54" autocomplete="off"></label>
+      <label class="todo">Memória e estado<input name="detalhe" maxlength="70" placeholder="Ex.: 128 GB, risquinho na tampa" autocomplete="off"></label>
       <label>Tipo<select name="tipo"><option>Usado</option><option>Novo</option></select></label>
-      <label>Preço (R$)<input name="preco" inputmode="numeric" maxlength="9" placeholder="Ex.: 650…" autocomplete="off"></label>
+      <label>Preço (R$)<input name="preco" inputmode="numeric" maxlength="9" placeholder="Ex.: 650" autocomplete="off"></label>
       <button class="bt todo">Colocar no site</button>
       <p class="todo" id="msg" role="status"></p>
     </form>
@@ -297,18 +288,8 @@ function ir(i) {
 CENAS.forEach((c, i) => { const b = el("button", "", c.aba); b.type = "button"; b.onclick = () => ir(i); $("abas").append(b); new Image().src = uns(c.foto, 800, 1000); });
 pintar(0);
 addEventListener("resize", caber); document.fonts?.ready.then(caber);
-const girar = sim => {
-  clearInterval(giro); giro = 0;
-  if (sim) giro = setInterval(() => { if (!document.hidden && !$("painel").open) ir((cena + 1) % CENAS.length); }, 4500);
-  $("pausa").setAttribute("aria-label", sim ? "Pausar a troca de fotos" : "Continuar a troca de fotos");
-  $("pausa").querySelector("path").setAttribute("d", sim ? "M4 2h4v16H4zM12 2h4v16h-4z" : "M5 2l12 8-12 8z");
-};
-if (!calmo) {
-  $("pausa").hidden = false; girar(true);
-  $("pausa").onclick = () => girar(!giro);
-  // Quem foi mexer nas opções não quer que elas mudem sozinhas
-  [$("abas"), document.querySelector(".fala")].forEach(x => ["pointerdown", "pointerover", "focusin"].forEach(ev => x.addEventListener(ev, () => { if (giro) girar(false); })));
-}
+if (!calmo) { giro = setInterval(() => { if (!document.hidden && !$("painel").open) ir((cena + 1) % CENAS.length); }, 4500);
+  ["pointerdown", "focusin", "pointerover"].forEach(ev => $("hero").addEventListener(ev, () => clearInterval(giro), { once: true })); }
 
 /* ---- celulares ---- */
 const CHAVE = "darincell_demo";
@@ -316,7 +297,7 @@ let cels;
 try { cels = JSON.parse(localStorage.getItem(CHAVE)); } catch {}
 if (!Array.isArray(cels)) cels = EXEMPLOS;
 const guardar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(cels)); return true; } catch { return false; } };
-const imagem = c => { if (!c.foto) return el("div", "sem", "Sem foto"); const i = el("img"); i.src = src(c.foto); i.alt = c.nome; i.width = i.height = 800; i.loading = "lazy"; return i; };
+const imagem = c => { if (!c.foto) return el("div", "sem", "Sem foto"); const i = el("img"); i.src = src(c.foto); i.alt = c.nome; i.loading = "lazy"; return i; };
 
 function mostrar() {
   const venda = cels.filter(c => !c.vendido);
@@ -344,12 +325,7 @@ mostrar();
 /* ---- painel ---- */
 let fotoNova = "", lendo = null;
 $("abrir").onclick = () => $("painel").showModal();
-const pelaMetade = () => !!fotoNova || ["nome", "detalhe", "preco"].some(k => $("novo").elements[k].value.trim());
-const podeSair = () => !pelaMetade() || confirm("Este celular ainda não foi colocado no site. Sair e perder o que digitou?");
-const limpar = () => { $("novo").reset(); previa(""); lendo = null; $("msg").textContent = ""; };
-$("fechar").onclick = () => { if (!podeSair()) return; limpar(); $("painel").close(); $("celulares").scrollIntoView(); };
-$("painel").addEventListener("cancel", e => { if (e.target !== $("painel")) return; if (podeSair()) limpar(); else e.preventDefault(); });
-addEventListener("beforeunload", e => { if (pelaMetade()) e.preventDefault(); });
+$("fechar").onclick = () => { $("painel").close(); $("celulares").scrollIntoView(); };
 // Diminui a foto no próprio aparelho antes de guardar
 async function reduzir(arq) {
   const url = URL.createObjectURL(arq);
