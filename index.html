@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darin Cell | Celulares, acessórios e conserto em Jerumenha</title>
+<meta name="description" content="Celulares novos e usados, capinhas, fones, cartão de memória e conserto de celular e computador em Jerumenha, Piauí. Chame no WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#25282c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#1b6a90;--noite:#0f3f58;--verm:#d8322a;--placa:#f3f6f7;--parede:#25282c;--fio:#cfdae0;--txt:#1f2d36;--suave:#51656f;--m:clamp(1.25rem,4vw,3.5rem);--curva:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--txt);font:400 1.0625rem/1.55 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--verm);outline-offset:3px}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[hidden]{display:none!important}
+.larga{font-stretch:125%;font-weight:900;letter-spacing:-.03em;line-height:.95}
+h2{font-stretch:125%;font-weight:900;letter-spacing:-.03em;line-height:1;font-size:clamp(1.9rem,5.2vw,3.9rem);color:var(--azul);text-wrap:balance}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.6rem 1.5rem;border:0;border-radius:6px;background:var(--verm);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .2s}
+.bt:hover{background:#b3241d}
+.bt.vaz{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.bt.vaz:hover{background:#8aa3b02e}
+.demo{background:var(--parede);color:#fff;text-align:center;font-size:.875rem;padding:.5rem 1rem}
+
+/* topo */
+.topo{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem var(--m);background:var(--placa)}
+.logo{font-size:1.45rem;text-decoration:none;color:var(--azul);white-space:nowrap;padding-top:.35rem}
+.logo b{color:var(--verm);font-weight:inherit}
+.logo i{font-style:normal;position:relative}
+.logo svg{position:absolute;left:50%;top:-.16em;width:.42em;transform:translateX(-50%);color:var(--verm)}
+.topo nav{display:flex;gap:1.75rem}
+.topo nav a{color:var(--noite);text-decoration:none;font-weight:600;padding:.6rem 0}
+.topo nav a:hover{text-decoration:underline;text-underline-offset:.3em}
+
+/* hero: a palavra gigante da placa */
+.hero{background:var(--placa);padding:0 var(--m) 2rem;overflow:clip}
+.palco{position:relative;display:grid;place-items:center;height:clamp(330px,60svh,640px)}
+.palco>*{grid-area:1/1}
+.palavra{font-size:16vw;white-space:nowrap;color:var(--azul);transition:opacity .3s,transform .6s var(--curva)}
+.palavra.fio{color:transparent;-webkit-text-stroke:2px #fff;z-index:2;pointer-events:none}
+.quadro{height:100%;aspect-ratio:4/5;border-radius:10px;overflow:hidden;z-index:1;background:#dbe5ea;transition:opacity .3s,transform .6s var(--curva)}
+.saindo .palavra{opacity:0;transform:translateX(-5%)}
+.saindo .quadro{opacity:0;transform:translateY(24px) scale(.97)}
+.fala{display:flex;align-items:center;justify-content:space-between;gap:1.25rem 2rem;margin-top:1.75rem}
+.fala p{font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.35;color:var(--noite);max-width:34ch;min-height:2.7em}
+.abas{display:grid;grid-template-columns:repeat(5,1fr);margin-top:1.75rem;border-top:2px solid var(--fio)}
+.abas button{background:none;border:0;border-top:4px solid transparent;margin-top:-3px;padding:.85rem 0;min-height:48px;text-align:left;font-weight:600;color:var(--suave);cursor:pointer}
+.abas button:hover{color:var(--azul)}
+.abas button[aria-pressed=true]{color:var(--verm);border-color:var(--verm)}
+
+section{padding:clamp(3.5rem,9vw,7rem) var(--m)}
+.cab{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1rem 2rem;margin-bottom:2.25rem}
+.cab p{color:var(--suave);max-width:40ch}
+
+/* celulares */
+.cels{display:grid;grid-template-columns:repeat(3,1fr);gap:2.25rem 1.5rem}
+.cel{display:flex;flex-direction:column}
+.cel .foto{aspect-ratio:1;border-radius:8px;overflow:hidden;background:var(--placa);position:relative}
+.cel .foto img{transition:transform .7s var(--curva)}
+.cel:hover .foto img{transform:scale(1.04)}
+.sem{display:grid;place-items:center;height:100%;color:var(--suave)}
+.selo{position:absolute;left:.75rem;top:.75rem;background:#fff;color:var(--noite);font-weight:700;font-size:.875rem;padding:.2rem .7rem;border-radius:4px}
+.cel h3{font-size:1.3rem;line-height:1.2;margin-top:1rem;overflow-wrap:anywhere}
+.cel p{color:var(--suave);margin-bottom:.9rem}
+.pe{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:auto}
+.pe b{font-size:1.45rem;font-weight:800;color:var(--noite);line-height:1.1}
+
+/* acessórios */
+.aces{background:var(--placa)}
+.trio{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.25rem}
+.ac{background:#fff;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.ac .foto{height:clamp(190px,24vw,320px)}
+.ac div:last-child{padding:1.4rem;display:flex;flex-direction:column;flex:1;gap:.5rem}
+.ac h3{font-size:1.4rem;line-height:1.15}
+.ac p{color:var(--suave)}
+.ac form{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:auto;padding-top:.75rem}
+.ac input{flex:1 1 180px;min-width:0}
+.ac label{flex-basis:100%;font-weight:600;margin-bottom:-.4rem}
+input,select{width:100%;min-height:50px;border:2px solid var(--fio);border-radius:6px;background:#fff;padding:.5rem .9rem}
+
+/* conserto: a parede escura da loja */
+.cons{background:var(--parede);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.cons h2{color:#fff}
+.cons>div>p{margin:1.25rem 0 2rem;font-size:1.15rem;color:#d3dade;max-width:42ch}
+.listas{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-bottom:2.25rem}
+.listas h3{font-size:1.1rem;margin-bottom:.4rem}
+.listas li{padding:.55rem 0;border-top:1px solid #ffffff2e;color:#d3dade}
+.fotos2{display:grid;grid-template-columns:1.35fr 1fr;gap:1rem;height:clamp(320px,44vw,600px)}
+.fotos2 img{border-radius:8px;min-height:0}
+.fotos2 img+img{height:72%;align-self:end}
+
+.loja{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem clamp(2rem,6vw,6rem)}
+.loja dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.7rem 1.5rem}
+.loja dt{font-weight:700;color:var(--noite)}.loja dd{margin:0}
+.botoes{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+footer{background:var(--parede);color:#c5cdd2;padding:1.75rem var(--m);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem 2rem;font-size:.9375rem}
+footer button{background:none;border:0;color:#fff;text-decoration:underline;text-underline-offset:.25em;min-height:44px;padding:0;cursor:pointer}
+
+/* painel */
+dialog{border:0;padding:0;width:min(560px,100%);height:100dvh;max-height:none;margin:0 0 0 auto;background:#fff;color:var(--txt)}
+dialog::backdrop{background:#10181ca6}
+.p-topo{position:sticky;top:0;z-index:1;background:var(--azul);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:.75rem 1.25rem}
+.p-topo h2{color:#fff;font-size:1.35rem}
+.p-corpo{padding:1.25rem}
+.p-aviso{background:var(--placa);border-radius:6px;padding:.8rem 1rem;font-size:.9375rem;margin-bottom:1.5rem}
+.p-corpo h3{font-size:1.2rem;margin-bottom:.9rem}
+#novo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+#novo label{font-weight:600}
+#novo .todo{grid-column:1/-1}
+#novo input,#novo select{margin-top:.3rem;font-weight:400}
+.pega{display:grid;place-items:center;height:170px;border:2px dashed var(--azul);border-radius:8px;color:var(--azul);cursor:pointer;overflow:hidden;position:relative}
+.pega:focus-within{outline:3px solid var(--verm);outline-offset:3px}
+.pega input{position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}
+.pega img{object-fit:contain}
+#msg{min-height:1.6em;margin-bottom:1rem;font-weight:600;color:var(--azul)}
+.linha{display:grid;grid-template-columns:64px 1fr auto;gap:.25rem 1rem;align-items:center;padding:.9rem 0;border-top:1px solid var(--fio)}
+.linha .mini{width:64px;height:64px;border-radius:6px;overflow:hidden;background:var(--placa);font-size:.75rem;grid-row:span 1}
+.linha small{color:var(--suave);display:block;font-size:.9rem}
+.linha b{overflow-wrap:anywhere;line-height:1.2;display:block}
+.linha .ops{display:flex;flex-direction:column;gap:.35rem}
+.linha button{min-height:44px;padding:.2rem .9rem;border-radius:6px;border:2px solid var(--fio);background:#fff;font-weight:600;cursor:pointer}
+.linha button:first-child{border-color:var(--azul);color:var(--azul)}
+.vendido .mini,.vendido>div:nth-child(2){opacity:.5}
+
+@media(max-width:900px){
+  .topo nav{display:none}
+  .trio,.cons,.loja{grid-template-columns:1fr}
+  .cels{grid-template-columns:1fr 1fr}
+  .palco{height:44svh;min-height:290px}
+  .fala{flex-direction:column;align-items:stretch}
+  .fala p{min-height:4.05em}
+  .abas{display:flex;overflow-x:auto;scrollbar-width:none;gap:1.4rem;margin-inline:calc(var(--m)*-1);padding-inline:var(--m)}
+  .abas button{white-space:nowrap;margin-top:0}
+}
+@media(max-width:560px){
+  .cels{grid-template-columns:1fr}
+  .cel .foto{aspect-ratio:5/4}
+  .palavra.fio{-webkit-text-stroke-width:1.4px}
+  .listas{gap:1.25rem}
+  .cons .bt,.ac .bt{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="demo" id="demo">Modelo de demonstração. Celulares, preços, serviços e fotos são exemplos.</div>
+<header class="topo">
+  <a class="logo larga" href="#inicio" aria-label="Darin Cell, início"><span aria-hidden="true">DAR<i>I<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M12 2v9M6 6a8.5 8.5 0 1 0 12 0"/></svg></i>N <b>CELL</b></span></a>
+  <nav aria-label="Seções"><a href="#celulares">Celulares</a><a href="#acessorios">Acessórios</a><a href="#conserto">Conserto</a><a href="#loja">A loja</a></nav>
+</header>
+
+<main id="inicio">
+<div class="hero" id="hero">
+  <h1 class="so-leitor">Darin Cell: celulares, acessórios e conserto em Jerumenha</h1>
+  <div class="palco">
+    <div class="palavra larga" id="pal1" aria-hidden="true">CELULAR</div>
+    <div class="quadro"><img id="hfoto" alt="" fetchpriority="high"></div>
+    <div class="palavra fio larga" id="pal2" aria-hidden="true">CELULAR</div>
+  </div>
+  <div class="fala"><p id="htxt"></p><a class="bt" id="hbt"></a></div>
+  <div class="abas" id="abas" role="group" aria-label="O que você procura?"></div>
+</div>
+
+<section id="celulares">
+  <div class="cab"><h2>Celulares à venda</h2><p>Gostou de um? Toque em Comprar e o Dario responde no zap.</p></div>
+  <div class="cels" id="cels"></div>
+  <p id="vazio" hidden>Nenhum celular no site agora. Chama no zap que o Dario diz o que chegou.</p>
+</section>
+
+<section class="aces" id="acessorios">
+  <div class="cab"><h2>Capinha, fone e memória</h2></div>
+  <div class="trio">
+    <article class="ac"><div class="foto"><img loading="lazy" data-u="1692780256774-198bc0a3bbf0" data-w="1000" alt="Capinhas de várias cores lado a lado"></div>
+      <div><h3>Capinhas</h3><p>Diga o modelo do seu celular e o Dario manda as cores que tem.</p>
+      <form id="fcap"><label for="modelo">Qual é o seu celular?</label><input id="modelo" placeholder="Ex.: Samsung A15" maxlength="40" autocomplete="off"><button class="bt">Ver cores no zap</button></form></div></article>
+    <article class="ac"><div class="foto"><img loading="lazy" data-u="1590658268037-6bf12165a8df" data-w="700" alt="Fones sem fio preto e branco"></div>
+      <div><h3>Fones</h3><p>Com fio e Bluetooth.</p><form><a class="bt" data-zap="Oi, Dario! Vim pelo site e quero um fone. Quais modelos e cores você tem?">Comprar</a></form></div></article>
+    <article class="ac"><div class="foto"><img loading="lazy" data-u="1632488507420-64f41ca8dd59" data-w="700" alt="Mão segurando um cartão de memória micro SD"></div>
+      <div><h3>Cartão de memória</h3><p>Mais espaço pra foto, vídeo e música.</p><form><a class="bt" data-zap="Oi, Dario! Vim pelo site e quero um cartão de memória. Quais tamanhos você tem?">Comprar</a></form></div></article>
+  </div>
+</section>
+
+<section class="cons" id="conserto">
+  <div>
+    <h2>Quebrou? Manda um vídeo</h2>
+    <p>Mostra o problema no zap e o Dario já te diz quanto fica.</p>
+    <div class="listas">
+      <div><h3>Celular</h3><ul><li>Troca de tela</li><li>Troca de bateria</li><li>Não carrega</li><li>Não liga</li></ul></div>
+      <div><h3>Computador</h3><ul><li>Formatação</li><li>Limpeza</li><li>Está lento</li><li>Não liga</li></ul></div>
+    </div>
+    <a class="bt" data-zap="Oi, Dario! Vim pelo site e preciso de um conserto. Vou te mandar um vídeo do problema.">Mandar vídeo no zap</a>
+  </div>
+  <div class="fotos2"><img loading="lazy" data-u="1539331586018-346b53b2aaa4" data-w="900" alt="Celular aberto durante a troca de tela"><img loading="lazy" data-u="1721333089073-215a56fd710c" data-w="700" alt="Conserto de notebook com chave de fenda"></div>
+</section>
+
+<section class="loja" id="loja">
+  <h2>Passa na loja, em Jerumenha</h2>
+  <div>
+    <dl><dt>WhatsApp</dt><dd>(89) 99456-4422</dd><dt>Instagram</dt><dd>@darincell_jerumenha</dd><dt>Endereço</dt><dd>A confirmar com o Dario</dd><dt>Horário</dt><dd>A confirmar com o Dario</dd></dl>
+    <div class="botoes"><a class="bt" data-zap="Oi, Dario! Vim pelo site. A loja está aberta agora?">Chamar no zap</a><a class="bt vaz" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Darin+Cell+Jerumenha+PI">Ver no mapa</a><a class="bt vaz" target="_blank" rel="noopener" href="https://www.instagram.com/darincell_jerumenha">Instagram</a></div>
+  </div>
+</section>
+</main>
+<footer><span>Darin Cell, Jerumenha, Piauí. Fotos: Unsplash.</span><button type="button" id="abrir">Painel do Dario</button></footer>
+
+<dialog id="painel" aria-labelledby="ptit">
+  <div class="p-topo"><h2 id="ptit">Painel do Dario</h2><button class="bt vaz" type="button" id="fechar">Ver o site</button></div>
+  <div class="p-corpo">
+    <p class="p-aviso">Demonstração: o que você cadastrar aparece só neste aparelho. Na versão final, tem senha e aparece pra todo mundo.</p>
+    <h3>Adicionar celular</h3>
+    <form id="novo">
+      <label class="pega todo"><span id="pegatxt">Tirar ou escolher foto</span><img id="prev" alt="Foto escolhida" hidden><input type="file" id="arq" accept="image/*" aria-label="Foto do celular"></label>
+      <label class="todo">Modelo<input name="nome" required maxlength="50" placeholder="Ex.: Moto G54" autocomplete="off"></label>
+      <label class="todo">Memória e estado<input name="detalhe" maxlength="70" placeholder="Ex.: 128 GB, risquinho na tampa" autocomplete="off"></label>
+      <label>Tipo<select name="tipo"><option>Usado</option><option>Novo</option></select></label>
+      <label>Preço (R$)<input name="preco" inputmode="numeric" maxlength="9" placeholder="Ex.: 650" autocomplete="off"></label>
+      <button class="bt todo">Colocar no site</button>
+      <p class="todo" id="msg" role="status"></p>
+    </form>
+    <h3>Seus celulares</h3>
+    <div id="lista"></div>
+  </div>
+</dialog>
+
+<script>
+(() => {
+const WHATSAPP = "5589994564422";
+
+// Celulares de exemplo. Preço 0 aparece como "Preço no zap".
+const EXEMPLOS = [
+  { id: "ex1", tipo: "Usado", nome: "Samsung Galaxy S21+", detalhe: "128 GB, bem conservado", preco: 1100, foto: "1610945265064-0e34e5519bbf" },
+  { id: "ex2", tipo: "Usado", nome: "Samsung Galaxy S23 Ultra", detalhe: "256 GB, sem marcas de uso", preco: 2900, foto: "1773414422164-eefdc240da58" },
+  { id: "ex3", tipo: "Novo", nome: "Celular novo na caixa", detalhe: "128 GB, com nota e garantia", preco: 900, foto: "1653179767387-35ce2dbdbb5d" },
+];
+
+// Palavras do topo
+const CENAS = [
+  { aba: "Celular", palavra: "CELULAR", foto: "1610945265064-0e34e5519bbf", texto: "Novos e usados, com foto e preço. Escolheu, chama no zap.", bt: "Ver celulares", href: "#celulares" },
+  { aba: "Capinha", palavra: "CAPINHA", foto: "1692780256774-198bc0a3bbf0", texto: "Diga o modelo do seu celular e receba as cores no zap.", bt: "Escolher capinha", href: "#acessorios" },
+  { aba: "Fone", palavra: "FONE", foto: "1590658268037-6bf12165a8df", texto: "Com fio ou Bluetooth, pra levar na hora.", bt: "Pedir um fone", zap: "Oi, Dario! Vim pelo site e quero um fone. Quais modelos e cores você tem?" },
+  { aba: "Conserto", palavra: "CONSERTO", foto: "1539331586018-346b53b2aaa4", texto: "Tela quebrada ou não carrega? Manda um vídeo e receba o preço.", bt: "Mandar vídeo no zap", zap: "Oi, Dario! Vim pelo site e preciso de um conserto. Vou te mandar um vídeo do problema." },
+  { aba: "Computador", palavra: "NOTEBOOK", foto: "1721333089073-215a56fd710c", texto: "Computador lento ou que não liga também tem jeito.", bt: "Falar do computador", zap: "Oi, Dario! Vim pelo site. Meu computador está com um problema: " },
+];
+
+const $ = id => document.getElementById(id);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+const uns = (id, w, h) => `https://images.unsplash.com/photo-${id}?w=${w}${h ? `&h=${h}` : ""}&fit=crop&q=75&auto=format`;
+const src = f => f.startsWith("data:") ? f : uns(f, 800, 800);
+const zap = m => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}`;
+const ligar = (a, m) => { a.href = zap(m); a.target = "_blank"; a.rel = "noopener"; };
+const reais = n => n ? n.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 }) : "Preço no zap";
+
+document.querySelectorAll("[data-zap]").forEach(a => ligar(a, a.dataset.zap));
+document.querySelectorAll("img[data-u]").forEach(i => i.src = uns(i.dataset.u, i.dataset.w));
+$("fcap").onsubmit = e => { e.preventDefault(); const m = $("modelo").value.trim(); window.open(zap(`Oi, Dario! Vim pelo site e quero uma capinha${m ? ` pro meu ${m}` : ""}. Quais cores você tem?`), "_blank", "noopener"); };
+
+/* ---- topo ---- */
+let cena = 0, vez = 0, giro;
+const calmo = matchMedia("(prefers-reduced-motion:reduce)").matches;
+function caber() {
+  const a = $("pal1"), b = $("pal2"), palco = a.parentElement;
+  a.style.fontSize = "100px";
+  const t = Math.min(palco.clientWidth / a.offsetWidth * 100, palco.clientHeight * .62);
+  a.style.fontSize = b.style.fontSize = t + "px";
+}
+function pintar(i) {
+  const c = CENAS[i], b = $("hbt");
+  $("pal1").textContent = $("pal2").textContent = c.palavra;
+  $("hfoto").src = uns(c.foto, 800, 1000); $("htxt").textContent = c.texto; b.textContent = c.bt;
+  if (c.zap) ligar(b, c.zap); else { b.href = c.href; b.removeAttribute("target"); }
+  [...$("abas").children].forEach((x, k) => x.setAttribute("aria-pressed", k === i));
+  caber();
+}
+function ir(i) {
+  if (i === cena) return;
+  cena = i; const minha = ++vez;
+  $("hero").classList.add("saindo");
+  setTimeout(() => { if (minha !== vez) return; pintar(i); requestAnimationFrame(() => requestAnimationFrame(() => $("hero").classList.remove("saindo"))); }, calmo ? 0 : 300);
+}
+CENAS.forEach((c, i) => { const b = el("button", "", c.aba); b.type = "button"; b.onclick = () => ir(i); $("abas").append(b); new Image().src = uns(c.foto, 800, 1000); });
+pintar(0);
+addEventListener("resize", caber); document.fonts?.ready.then(caber);
+if (!calmo) { giro = setInterval(() => { if (!document.hidden && !$("painel").open) ir((cena + 1) % CENAS.length); }, 4500);
+  ["pointerdown", "focusin", "pointerover"].forEach(ev => $("hero").addEventListener(ev, () => clearInterval(giro), { once: true })); }
+
+/* ---- celulares ---- */
+const CHAVE = "darincell_demo";
+let cels;
+try { cels = JSON.parse(localStorage.getItem(CHAVE)); } catch {}
+if (!Array.isArray(cels)) cels = EXEMPLOS;
+const guardar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(cels)); return true; } catch { return false; } };
+const imagem = c => { if (!c.foto) return el("div", "sem", "Sem foto"); const i = el("img"); i.src = src(c.foto); i.alt = c.nome; i.loading = "lazy"; return i; };
+
+function mostrar() {
+  const venda = cels.filter(c => !c.vendido);
+  $("vazio").hidden = venda.length > 0;
+  $("cels").replaceChildren(...venda.map(c => {
+    const card = el("article", "cel"), foto = el("div", "foto"), pe = el("div", "pe"), b = el("a", "bt", "Comprar");
+    foto.append(imagem(c), el("span", "selo", c.tipo));
+    b.setAttribute("aria-label", `Comprar ${c.nome} no WhatsApp`);
+    ligar(b, `Oi, Dario! Vi no site o ${c.nome}${c.detalhe ? ` (${c.detalhe})` : ""}${c.preco ? `, ${reais(c.preco)}` : ""}. Ainda tem? ${c.tipo === "Novo" ? "Quais cores?" : "Pode me mandar mais fotos?"}`);
+    pe.append(el("b", "", reais(c.preco)), b);
+    card.append(foto, el("h3", "", c.nome), el("p", "", c.detalhe), pe);
+    return card;
+  }));
+  $("lista").replaceChildren(...cels.map(c => {
+    const l = el("div", "linha" + (c.vendido ? " vendido" : "")), m = el("div", "mini"), t = el("div"), o = el("div", "ops");
+    const v = el("button", "", c.vendido ? "Voltar" : "Vendido"), x = el("button", "", "Apagar");
+    v.onclick = () => { c.vendido = !c.vendido; guardar(); mostrar(); };
+    x.onclick = () => { if (confirm(`Apagar ${c.nome}?`)) { cels = cels.filter(y => y !== c); guardar(); mostrar(); } };
+    m.append(imagem(c)); t.append(el("b", "", c.nome), el("small", "", c.vendido ? "Vendido, fora do site" : reais(c.preco))); o.append(v, x);
+    l.append(m, t, o); return l;
+  }));
+}
+mostrar();
+
+/* ---- painel ---- */
+let fotoNova = "", lendo = null;
+$("abrir").onclick = () => $("painel").showModal();
+$("fechar").onclick = () => { $("painel").close(); $("celulares").scrollIntoView(); };
+// Diminui a foto no próprio aparelho antes de guardar
+async function reduzir(arq) {
+  const url = URL.createObjectURL(arq);
+  try {
+    const i = new Image(); i.src = url; await i.decode();
+    const k = Math.min(1, 900 / Math.max(i.naturalWidth, i.naturalHeight)), cv = document.createElement("canvas");
+    cv.width = Math.round(i.naturalWidth * k); cv.height = Math.round(i.naturalHeight * k);
+    cv.getContext("2d").drawImage(i, 0, 0, cv.width, cv.height);
+    return cv.toDataURL("image/jpeg", .78);
+  } finally { URL.revokeObjectURL(url); }
+}
+const previa = f => { fotoNova = f; $("prev").hidden = !f; $("pegatxt").hidden = !!f; if (f) $("prev").src = f; };
+$("arq").onchange = e => {
+  const a = e.target.files[0]; if (!a) return;
+  $("msg").textContent = "";
+  lendo = reduzir(a).then(previa, () => { previa(""); $("msg").textContent = "Não consegui abrir essa foto. Tente outra."; });
+};
+$("novo").onsubmit = async e => {
+  e.preventDefault(); const f = e.target; await lendo;
+  const nome = f.nome.value.trim(); if (!nome) return;
+  cels = [{ id: "c" + Date.now(), tipo: f.tipo.value, nome, detalhe: f.detalhe.value.trim(), preco: Number(f.preco.value.split(",")[0].replace(/\D/g, "")), foto: fotoNova }, ...cels];
+  const ok = guardar(); mostrar(); f.reset(); previa(""); lendo = null;
+  $("msg").textContent = ok ? `${nome} já está no site.` : `${nome} entrou, mas some ao fechar: a memória deste navegador está cheia ou bloqueada.`;
+};
+})();
+</script>
+</body>
+</html>
