@@ -56,6 +56,26 @@ h2{font-stretch:125%;font-weight:900;letter-spacing:-.03em;line-height:1;font-si
 .abas button:hover{color:var(--azul)}
 .abas button[aria-pressed=true]{color:var(--verm);border-color:var(--verm)}
 
+/* banners (imagens feitas no Canva) */
+.ban{position:relative}
+.trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;aspect-ratio:2.4/1;display:flex;align-items:center;padding:0 calc(var(--m) + 4.5rem);color:#fff;overflow:hidden}
+.slide img{position:absolute;inset:0}
+.slide div{position:relative;max-width:46%}
+.slide h2{color:#fff}
+.slide p{margin:1rem 0 1.75rem;font-size:clamp(1.1rem,1.7vw,1.5rem);line-height:1.35;max-width:26ch}
+.slide .bt{background:#fff;color:var(--noite)}
+.slide .bt:hover{background:var(--placa);color:var(--verm)}
+.seta{position:absolute;top:50%;translate:0 -50%;width:48px;height:48px;display:grid;place-items:center;border:0;border-radius:6px;background:#fff;color:var(--noite);cursor:pointer}
+.seta:hover{color:var(--verm)}
+.seta svg{width:22px}
+.seta.a{left:var(--m)}.seta.d{right:var(--m)}
+.pontos{position:absolute;bottom:.6rem;left:0;right:0;display:flex;justify-content:center}
+.pontos button{border:0;background:none;padding:14px 5px;cursor:pointer}
+.pontos button::before{content:"";display:block;width:12px;height:6px;border-radius:3px;background:#fff;opacity:.55;transition:width .3s}
+.pontos button[aria-current=true]::before{width:32px;opacity:1}
+
 section{padding:clamp(3.5rem,9vw,7rem) var(--m)}
 .cab{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1rem 2rem;margin-bottom:2.25rem}
 .cab p{color:var(--suave);max-width:40ch}
@@ -139,6 +159,12 @@ dialog::backdrop{background:#10181ca6}
   .fala p{min-height:4.05em}
   .abas{display:flex;overflow-x:auto;scrollbar-width:none;gap:1.4rem;margin-inline:calc(var(--m)*-1);padding-inline:var(--m)}
   .abas button{white-space:nowrap;margin-top:0}
+  .slide{aspect-ratio:auto;height:480px;align-items:flex-start;padding:2rem var(--m)}
+  .slide div{max-width:none}
+  .slide h2{font-size:2.1rem}
+  .slide p{margin:.7rem 0 1.1rem}
+  .slide img{inset:auto 0 0;height:300px;object-position:92% 50%;-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
+  .seta{display:none}
 }
 @media(max-width:560px){
   .cels{grid-template-columns:1fr}
@@ -167,6 +193,17 @@ dialog::backdrop{background:#10181ca6}
   </div>
   <div class="fala"><p id="htxt"></p><a class="bt" id="hbt"></a></div>
   <div class="abas" id="abas" role="group" aria-label="O que você procura?"></div>
+</div>
+
+<div class="ban" id="ban" role="region" aria-label="Destaques">
+  <div class="trilho" tabindex="0" aria-label="Banners">
+    <article class="slide" style="background:#064a69"><img src="banners/celulares.webp" width="1920" height="960" loading="lazy" alt="Três celulares: vermelho, preto e branco"><div><h2>Celular novo ou usado</h2><p>Com foto e preço. Gostou, chama no zap.</p><a class="bt" href="#celulares">Ver celulares</a></div></article>
+    <article class="slide" style="background:#d62f29"><img src="banners/capinhas.webp" width="1920" height="960" loading="lazy" alt="Capinhas coloridas ao lado de um fone sem fio"><div><h2>Capinhas e fones</h2><p>Diga o modelo do seu celular e receba as cores no zap.</p><a class="bt" href="#acessorios">Escolher capinha</a></div></article>
+    <article class="slide" style="background:#2e3235"><img src="banners/conserto.webp" width="1920" height="960" loading="lazy" alt="Celular com a tela quebrada e uma chave de precisão"><div><h2>Quebrou a tela?</h2><p>Manda um vídeo e o Dario diz quanto fica.</p><a class="bt" data-zap="Oi, Dario! Vim pelo site e quebrei a tela do meu celular. Vou te mandar um vídeo.">Mandar vídeo no zap</a></div></article>
+  </div>
+  <button class="seta a" type="button" aria-label="Banner anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="seta d" type="button" aria-label="Próximo banner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="pontos"></div>
 </div>
 
 <section id="celulares">
@@ -290,6 +327,16 @@ pintar(0);
 addEventListener("resize", caber); document.fonts?.ready.then(caber);
 if (!calmo) { giro = setInterval(() => { if (!document.hidden && !$("painel").open) ir((cena + 1) % CENAS.length); }, 4500);
   ["pointerdown", "focusin", "pointerover"].forEach(ev => $("hero").addEventListener(ev, () => clearInterval(giro), { once: true })); }
+
+/* ---- banners ---- */
+const trilho = document.querySelector(".trilho"), pontos = document.querySelector(".pontos"), total = trilho.children.length;
+const banner = () => Math.round(trilho.scrollLeft / trilho.clientWidth);
+const irBanner = i => trilho.scrollTo({ left: (i + total) % total * trilho.clientWidth, behavior: calmo ? "auto" : "smooth" });
+const marcar = () => [...pontos.children].forEach((b, k) => b.setAttribute("aria-current", k === banner()));
+for (let i = 0; i < total; i++) { const b = el("button"); b.type = "button"; b.setAttribute("aria-label", `Banner ${i + 1} de ${total}`); b.onclick = () => irBanner(i); pontos.append(b); }
+document.querySelector(".seta.a").onclick = () => irBanner(banner() - 1);
+document.querySelector(".seta.d").onclick = () => irBanner(banner() + 1);
+trilho.addEventListener("scroll", marcar, { passive: true }); marcar();
 
 /* ---- celulares ---- */
 const CHAVE = "darincell_demo";
