@@ -1,0 +1,53 @@
+# Suba pelo deploy/subir.sh: é ele que preenche IMAGEM e NO_ID.
+version: "3.8"
+
+services:
+  darincell:
+    image: ${IMAGEM:?rode pelo deploy/subir.sh}
+    networks:
+      - public
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+    deploy:
+      mode: replicated
+      replicas: 1
+      placement:
+        constraints:
+          # A imagem é montada nesta máquina e só existe nela.
+          - node.id == ${NO_ID:?rode pelo deploy/subir.sh}
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 128M
+      restart_policy:
+        condition: any
+        delay: 5s
+      update_config:
+        order: start-first
+        failure_action: rollback
+      labels:
+        - traefik.enable=true
+        - traefik.docker.network=public
+        - traefik.http.services.darincell.loadbalancer.server.port=80
+
+        - "traefik.http.routers.darincell.rule=Host(`bradbot.site`) && (Path(`/darin`) || PathPrefix(`/darin/`))"
+        - traefik.http.routers.darincell.priority=1000
+        - traefik.http.routers.darincell.entrypoints=websecure
+        - traefik.http.routers.darincell.tls=true
+        - traefik.http.routers.darincell.tls.certresolver=letsencryptresolver
+        - traefik.http.routers.darincell.service=darincell
+
+        # Separado: se o certificado de um falhar, o outro continua.
+        - "traefik.http.routers.darincell-www.rule=Host(`www.bradbot.site`) && (Path(`/darin`) || PathPrefix(`/darin/`))"
+        - traefik.http.routers.darincell-www.priority=1000
+        - traefik.http.routers.darincell-www.entrypoints=websecure
+        - traefik.http.routers.darincell-www.tls=true
+        - traefik.http.routers.darincell-www.tls.certresolver=letsencryptresolver
+        - traefik.http.routers.darincell-www.service=darincell
+
+networks:
+  public:
+    external: true

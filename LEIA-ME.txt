@@ -1,0 +1,4 @@
+DARIN CELL (modelo de demonstração)  -  https://www.bradbot.site/darin
+
+Celulares de exemplo, textos do topo e WhatsApp: começo do loja.js
+Pôr no ar: rode deploy/subir.sh na VPS.
